@@ -1,4 +1,4 @@
-# Intelligent PDF Learning Assistant
+# Intelligent PDF Learning Assistant 
 
 An AI-powered application that analyzes PDF documents and generates multiple-choice questions (MCQs) using locally running AI models.
 
