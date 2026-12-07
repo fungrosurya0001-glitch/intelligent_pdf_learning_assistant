@@ -8,7 +8,7 @@ The Intelligent PDF Learning Assistant is designed to make studying easier by au
 
 The application uses Streamlit for its user interface and Ollama to run AI models locally, reducing dependency on paid cloud-based AI APIs.
 
-## Key Features
+## Key Features 
 
 - Upload and process PDF documents.
 - Extract text from PDF files.
